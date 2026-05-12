@@ -390,7 +390,8 @@ class DFPExternalStorageFile(File):
 			return False
 		if self.file_url and self.file_url.startswith(URL_PREFIXES):
 			# frappe.throw(_("Not implemented save http(s)://file(s) to local."))
-			raise NotImplementedError("http(s)://file(s) not ready to be saved to local or external storage(s).")
+			# raise NotImplementedError("http(s)://file(s) not ready to be saved to local or external storage(s).")
+			return False
 
 		original_file_url = self.file_url
 
